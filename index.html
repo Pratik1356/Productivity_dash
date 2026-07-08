@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productivity Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+    
+        <h1>Productivity Dashboard</h1>
+        
+    
+        <button id="themeBtn">
+            <i class="ri-moon-line"></i>
+        </button>
+    
+    </header>
+
+
+
+    <section class="dashboard">
+        
+
+        <div class="card" id="todo">
+        
+            <h2>Todo List</h2>
+        
+            <div class="todo-input">
+        
+                <input type="text" id="taskInput" placeholder="Enter a task">
+        
+                <button id="addTask">
+                    Add 
+                </button>
+        
+            </div>
+        
+            <ul id="taskList"></ul>
+        
+        </div>
+
+        <div class="card" id="planner">
+        
+            <h2>Daily Planner</h2>
+        
+            <div class="planner-input">
+        
+                <input type="time" id="planTime">
+        
+                <input type="text" id="planText" placeholder="Enter your plan">
+        
+                <button id="addPlan">
+                    Add
+                </button>
+        
+            </div>
+        
+            <ul id="plannerList"></ul>
+        
+        </div>
+
+        <div class="card" id="quote">
+        
+            <h2>Motivation Quote</h2>
+        
+            <p id="quoteText">
+                Click the button to get motivated!
+            </p>
+        
+            <button id="quoteBtn">
+                New Quote
+            </button>
+        
+        </div>
+        
+        <div class="card" id="timer">
+            <h2>Pomodoro Timer</h2>
+            <h1 id="timeDisplay">25:00</h1>
+            <div class="timer-buttons">
+        
+                <button id="startBtn">Start</button>     
+                <button id="pauseBtn">Pause</button>
+                <button id="resetBtn">Reset</button>
+        
+            </div>
+        
+        </div>
+
+        <div class="card" id="weather">
+            <h2>Weather</h2>
+            <div class="weather-search">
+                <input type="text" id="cityInput" placeholder="Enter city name">
+                <button id="searchWeather">
+                    Search
+                </button>
+            </div>
+            <div class="weather-info">
+                <h3 id="cityName">Mumbai</h3>
+                <h1 id="temperature">--°C</h1>
+                <p id="weatherType">Cloudy</p>
+                <div class="weather-details">
+                    <div>
+                        <i class="ri-drop-fill"></i>
+                        <span id="humidity">--%</span>
+                    </div>
+                    <div>
+                        <i class="ri-windy-fill"></i>
+                        <span id="wind">-- km/h</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" id="dateTime">
+        
+            <h2>Date & Time</h2>
+        
+            <div class="clock-box">
+        
+                <h1 id="clock">
+                    00:00:00
+                </h1>
+        
+                <h3 id="day">
+                    Monday
+                </h3>
+        
+                <p id="date">
+                    01 January 2026
+                </p>
+        
+            </div>
+        
+        </div>
+
+        <div class="card" id="goals">
+        
+            <h2>Daily Goals</h2>
+        
+            <div class="goal-input">
+        
+                <input type="text" id="goalInput" placeholder="Enter your goal...">
+        
+                <button id="addGoal">
+                    Add
+                </button>
+        
+            </div>
+        
+            <ul id="goalList"></ul>
+        
+            <div class="goal-footer">
+        
+                <p id="goalProgress">
+                    0 / 0 Completed
+                </p>
+        
+            </div>
+        
+        </div>
+
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
